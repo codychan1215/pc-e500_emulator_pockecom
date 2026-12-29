@@ -1,4 +1,4 @@
-# PC-E500 / PC-E650 / PC-U6000 Emulator for Windows (PokeCom)
+﻿# PC-E500 / PC-E650 / PC-U6000 Emulator for Windows (PokeCom)
 
 [日本語版 README](README.md)
 
@@ -264,7 +264,6 @@ The user manual is at [app/manual/index_en.html](app/manual/index_en.html) (Japa
 Build tools: Visual Studio C++ x64 build tools and the .NET 10 SDK. Python 3 and Pillow are needed for the full test run (not for running the app).
 
 ```powershell
-cd Emulator
 ./build.ps1
 ./test.ps1
 ```

@@ -275,7 +275,6 @@ SC62015命令実行、256KB ROM、内蔵RAM／RAMカードとミラー、HD61102
 ビルド環境: Visual Studio C++ x64ビルドツールと.NET 10 SDK。全テストにはPython 3とPillowも必要です（アプリ起動には不要）。
 
 ```powershell
-cd Emulator
 ./build.ps1
 ./test.ps1
 ```

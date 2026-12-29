@@ -1,4 +1,4 @@
-# Third-party source notices
+﻿# Third-party source notices
 
 This program incorporates code from PockEmul:
 
