@@ -15,4 +15,4 @@ The CE-140F protocol implementation was informed by ffxx68/Sharp_ce140f_emul (ht
 
 The internal-RAM expansion sizes (128KB / 256KB) follow the well-known 62256 -> 628128 replacement described at https://www.oit.ac.jp/labs/rd/rssrv/kobayashi-lab/~yagshi/old_web/misc/pocketcom/memup/index.html.
 
-The self-contained desktop build includes the Microsoft .NET runtime. Its third-party notices are distributed in `app/DOTNET-THIRD-PARTY-NOTICES.txt`; see also https://github.com/dotnet/runtime and https://github.com/dotnet/winforms.
+The self-contained desktop build includes the Microsoft .NET runtime. Its third-party notices are kept in the repository at `third_party/dotnet/DOTNET-THIRD-PARTY-NOTICES.txt` (`build.ps1` runs `dotnet publish ... -o app` and does not copy license files into `app/`); see also https://github.com/dotnet/runtime and https://github.com/dotnet/winforms.

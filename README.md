@@ -297,7 +297,7 @@ CPUファイルは `tools/prepare_core.py` で移植元から抽出していま�
 |---|---|
 | 本プロジェクトのソースコード（`src/`、`tests/`、`tools/`） | [GNU General Public License v2.0 or later](LICENSE) |
 | SC62015 CPUコア（`src/native/sc62015.*`、`third_party/pockemul/`） | GPL-2.0。[matsumo/PockEmul](https://github.com/matsumo/PockEmul/tree/898c891abb25da94df8951f13a9fc4a0b986c69d) から移植。Copyright (C) Matsumo 1998,1999 |
-| ビルド済みアプリに同梱する .NET ランタイム / Windows Forms | MIT。通知は `app/DOTNET-LICENSE.txt`、`app/DOTNET-THIRD-PARTY-NOTICES.txt`、`app/WINDOWSDESKTOP-LICENSE.txt` |
+| ビルド済みアプリに同梱する .NET ランタイム / Windows Forms | MIT。通知はリポジトリ内の `third_party/dotnet/DOTNET-LICENSE.txt`、`third_party/dotnet/DOTNET-THIRD-PARTY-NOTICES.txt`、`third_party/dotnet/WINDOWSDESKTOP-LICENSE.txt`（`build.ps1` は `dotnet publish ... -o app` のみで、ライセンスファイルを `app/` へコピーする処理は存在しない） |
 | 内蔵ROM・テクニカルリファレンスマニュアル | 本プロジェクトに**含まれません**。シャープ株式会社の著作物であり、利用者が所有する実機から各自で吸い出してください。ROMのダウンロード・埋め込み・再配布は行いません |
 
 詳細な由来は [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) にまとめています。SHARP、PC-E500、CE-140F などの名称は各権利者の商標です。本プロジェクトはシャープ株式会社とは無関係です。

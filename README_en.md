@@ -285,7 +285,7 @@ The CPU files are extracted from the original with `tools/prepare_core.py` (Pyth
 |---|---|
 | This project's sources (`src/`, `tests/`, `tools/`) | [GNU General Public License v2.0 or later](LICENSE) |
 | SC62015 CPU core (`src/native/sc62015.*`, `third_party/pockemul/`) | GPL-2.0, ported from [matsumo/PockEmul](https://github.com/matsumo/PockEmul/tree/898c891abb25da94df8951f13a9fc4a0b986c69d). Copyright (C) Matsumo 1998,1999 |
-| .NET runtime / Windows Forms bundled in the build | MIT; notices in `app/DOTNET-LICENSE.txt`, `app/DOTNET-THIRD-PARTY-NOTICES.txt`, `app/WINDOWSDESKTOP-LICENSE.txt` |
+| .NET runtime / Windows Forms bundled in the build | MIT; notices are kept in the repository at `third_party/dotnet/DOTNET-LICENSE.txt`, `third_party/dotnet/DOTNET-THIRD-PARTY-NOTICES.txt`, `third_party/dotnet/WINDOWSDESKTOP-LICENSE.txt` (`build.ps1` only runs `dotnet publish ... -o app`; license files are not copied into `app/`) |
 | Internal ROM, Technical Reference Manual | **Not included.** Copyright Sharp Corporation; dump the ROM from your own machine. No ROM is downloaded, embedded or redistributed |
 
 Provenance details are in [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). SHARP, PC-E500, CE-140F and other names are trademarks of their respective owners. This project is not affiliated with Sharp Corporation.
